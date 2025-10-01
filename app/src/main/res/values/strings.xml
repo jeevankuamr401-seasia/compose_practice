@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Tweets Demo</string>
+
+    <string name="error_found">Error Found</string>
+</resources>
